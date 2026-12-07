@@ -1,0 +1,4 @@
+Name: One Rule Dies With You
+Hook: A tiny dungeon crawler where every death permanently rewrites one law of the game.
+Core loop: Pick a door, outfight or outsmart its guardian in thirty seconds, seize the relic, and descend.
+Why replay: The law that mutates is chosen from your own last mistake, so every descent plays by physics written by how you died.
